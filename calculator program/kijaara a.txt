@@ -1,0 +1,17 @@
+   ECHO OFF
+   color 2
+   title calculator program
+   ECHO Calculator made by KIJAARA JEREMIAH *** ICT PROJECT 26/06/2025  ***
+   ECHO.
+   ECHO * = MULTIPLY
+   ECHO * = ADD
+   ECHO * = SUBTRACT
+   ECHO / = DIVIDE
+   ECHO --------------------------------------- ------
+   pause
+
+   : loop
+   echo.
+   echo --------------------------------------- ------
+   SET /P undef line=
+   set /a UNDEFine=
